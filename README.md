@@ -15,9 +15,11 @@ I source in Chinese and decide with data — aspiring purchasing &amp; SCM profe
 <img src="https://img.shields.io/badge/Espa%C3%B1ol-A2-6B8E5A?style=flat-square&labelColor=16233A" alt="Español A2">
 <a href="mailto:unhayim@gmail.com"><img src="https://img.shields.io/badge/Gmail-unhayim%40gmail.com-6B8E5A?style=flat-square&labelColor=16233A&logo=gmail&logoColor=E8EAED" alt="Gmail"></a>
 
-<sub>성균관대학교 경영학 · 컬처앤테크놀로지융합 (2026) &nbsp;·&nbsp; 코드잇 AI 엔지니어링 부트캠프 1,250시간 수료</sub>
-
 </div>
+
+## 학력 · 경력 · 활동
+
+<img src="assets/career.svg" alt="학력: 성균관대학교 경영학·컬처앤테크놀로지융합 졸업(2026.02). 경력: 펄스나인 체험형 인턴(2026.09–10), 평택시청 수도요금2팀 청년인턴(2023.01), 리치스테이 호텔 프런트·전산(2022.05–12). 활동·교육: 코드잇 AI 엔지니어링 부트캠프 1,250시간 수료, 차·커피 동아리 다정 집행부장·기획부장, 창업경진대회 iHAD 팀장" width="100%">
 
 ## 이런 문제를 풀었습니다
 
