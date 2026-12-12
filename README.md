@@ -13,7 +13,7 @@ I source in Chinese and decide with data — aspiring purchasing &amp; SCM profe
 <img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-Native-6B8E5A?style=flat-square&labelColor=16233A" alt="中文 Native">
 <img src="https://img.shields.io/badge/English-OPIc%20IH-6B8E5A?style=flat-square&labelColor=16233A" alt="English OPIc IH">
 <img src="https://img.shields.io/badge/Espa%C3%B1ol-A2-6B8E5A?style=flat-square&labelColor=16233A" alt="Español A2">
-<a href="mailto:unhayim@gmail.com"><img src="https://img.shields.io/badge/Gmail-unhayim%40gmail.com-6B8E5A?style=flat-square&labelColor=16233A&logo=gmail&logoColor=E8EAED" alt="Gmail"></a>
+<a href="mailto:jockey2734@naver.com"><img src="https://img.shields.io/badge/Email-jockey2734%40naver.com-6B8E5A?style=flat-square&labelColor=16233A&logo=naver&logoColor=E8EAED" alt="Email jockey2734@naver.com"></a>
 
 </div>
 
@@ -40,7 +40,6 @@ I source in Chinese and decide with data — aspiring purchasing &amp; SCM profe
 
 </details>
 
-<div align="center">
 <br>
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,nextjs,pytorch&theme=dark" alt="Python, FastAPI, PostgreSQL, Docker, Next.js, PyTorch">
-</div>
+
+<img src="assets/tools.svg" alt="AI: LangGraph, RAG, Ollama · Qwen3.5 9B, BGE-M3, Qdrant, RAGAS / Data · Server: Python, FastAPI, PostgreSQL, Docker, PyTorch" width="100%">
